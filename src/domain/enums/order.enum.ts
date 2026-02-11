@@ -1,0 +1,18 @@
+export enum OrderStatus {
+  CONFIRMED = 'CONFIRMED',
+  REJECTED = 'REJECTED',
+  PENDING = 'PENDING'
+}
+
+export enum RejectionReason {
+  ORDER_TOTAL_TOO_HIGH = 'ORDER_TOTAL_TOO_HIGH',
+  INSUFFICIENT_ITEMS = 'INSUFFICIENT_ITEMS',
+  ITEM_NOT_FOUND = 'ITEM_NOT_FOUND',
+  INVALID_CUSTOMER = 'INVALID_CUSTOMER'
+}
+
+export const OrderThresholds = {
+  MAX_ORDER_TOTAL: 5000, // $50.00 in cents
+  MIN_QUANTITY: 1,
+  MAX_QUANTITY: 100
+} as const;
